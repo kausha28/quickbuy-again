@@ -1,0 +1,23 @@
+.woo-reorder-button {
+    color: var(--woo-reorder-button-color, #0071a1) !important;
+    background-color: #f1f1f1; /* Optional: Add background */
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+}
+.reorder-again-button[data-color] {
+  color: attr(data-color color);
+}
+.reorder-again-button {
+  background-color: transparent; /* Default background */
+}
+
+.reorder-again-button[data-color] {
+  background-color: attr(data-color color); /* Apply color from data-color attribute */
+}
+
+.reorder-again-button {
+    color: #0071a1 !important;
+}
+
